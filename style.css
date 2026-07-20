@@ -34,7 +34,7 @@ main
     margin-top: 141px;
 }
 
-.header_container, .hero_container, .companies_container, .features_container, .options_container
+.header_container, .hero_container, .companies_container, .features_container, .options_container, .pricing
 {
     max-width: 1069px;
     margin-inline: auto;
